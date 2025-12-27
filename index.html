@@ -1,0 +1,1796 @@
+<html lang="fa"><head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="https://sarafi.af/assets/img/favicon.png" type="image/png">
+    <meta name="csrf-token" content="X8e5PTNwGgRmhYtW4rVVuNU0zwqS3lL8u6dtXI0p">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="https://sarafi.af/assets/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://sarafi.af/assets/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://sarafi.af/assets/img/favicon-16x16.png">
+    <link rel="manifest" href="https://sarafi.af/assets/img/site.webmanifest">
+    <link rel="mask-icon" href="https://sarafi.af/assets/img/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#2d89ef">
+    <meta name="theme-color" content="#ffffff">
+    
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,600,700%7CSource+Sans+Pro:200,300,400,500,600,700,900" rel="stylesheet">
+
+    <!--meta info-->
+    
+            
+        <style>
+
+            *{
+                direction: rtl!important;
+            }
+
+        </style>
+
+    
+    <link rel="stylesheet" href="https://sarafi.af/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://sarafi.af/assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://sarafi.af/assets/css/slick-fa.css">
+    <link rel="stylesheet" href="https://sarafi.af/assets/css/slick-theme-fa.css">
+    <link rel="stylesheet" href="https://sarafi.af/assets/css/simpletabs-fa.css">
+    <link rel="stylesheet" href="https://sarafi.af/assets/css/select2.min.css">
+    <link rel="stylesheet" href="https://sarafi.af/assets/css/style-fa.css">
+
+    <style>
+        /* پایه */
+        body{
+            font-family: 'Roboto', Tahoma, Arial, sans-serif;
+            background: #f6f8fb;
+            color: #222;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+        }
+
+        .container{
+            max-width: 994px !important;
+        }
+
+        /* هدر نرخ‌ها */
+        .topRates{
+            background: linear-gradient(90deg, #0b74de 0%, #1ea3ff 100%);
+            color: #fff;
+            border-radius: 6px;
+            padding: 10px 12px;
+            margin-bottom: 12px;
+        }
+
+        .topRates .logo img{filter:brightness(1.05)}
+
+        .topRates .col a{
+            display: block;
+            padding: 8px 10px;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background .18s ease, transform .12s ease;
+        }
+
+        .topRates .col a:hover{background: rgba(255,255,255,0.06); transform:translateY(-2px)}
+
+        .topRates p{margin:0; font-size:13px; opacity:0.95}
+        .topRates span{display:block; font-weight:700; font-size:17px}
+        .topRates b{font-weight:700}
+        .topRates i{font-size:11px; opacity:0.9}
+
+        .topRates .down{color:#ffb0b0}
+        .topRates .up{color:#b6ffcf}
+
+        /* منو */
+        .menu{background:#fff; box-shadow:0 2px 8px rgba(20,30,60,0.06); border-radius:6px; padding:6px 10px}
+        .navbar .nav-link{color:#334; padding:8px 12px}
+        .navbar .nav-item.active .nav-link{color:#0b74de; font-weight:600}
+
+        /* جستجو */
+        .searchHolder .form-control{border-radius:20px; padding:6px 12px; font-size:13px}
+        .searchButton{background:transparent; border:none; color:#0b74de}
+
+        /* جدول نرخ‌ها */
+        .homeRates{width:100%; border-collapse:collapse; box-shadow:0 6px 18px rgba(35,50,80,0.06); background:#fff; border-radius:6px; overflow:hidden}
+        .homeRates thead tr{background:#f1f6fb}
+        .homeRates th{font-weight:600; padding:12px 14px; text-align:right}
+        .homeRates tbody td{padding:12px 14px; border-top:1px solid #f1f5f9; vertical-align:middle}
+        .homeRates tbody tr:nth-child(even){background:#fbfdff}
+        .homeRates img.dRates{width:26px; margin-left:8px; vertical-align:middle}
+
+        /* عناوین */
+        .marketTitle{font-size:18px; margin-bottom:8px}
+
+        /* واکنش‌گرا: تبدیل کارت‌ها به اسکرول افقی روی موبایل */
+        @media (max-width:767px){
+            .topRates .row{display:flex; gap:8px; overflow:auto; -webkit-overflow-scrolling:touch}
+            .topRates .col{min-width:120px; flex:0 0 auto}
+            .menu .navbar{padding:0}
+            .homeRates thead{display:none}
+            .homeRates tbody td{display:block; width:100%}
+            .homeRates tbody tr{display:block; margin-bottom:10px; border-radius:6px; box-shadow:0 2px 8px rgba(20,30,60,0.04)}
+            .homeRates tbody td:before{content:attr(data-label); float:right; font-weight:700; margin-left:6px}
+        }
+
+        /* کلاس‌های وضعیت */
+        .up{color:#2ecc71}
+        .down{color:#e74c3c}
+
+    </style>
+
+    
+    <title>SARAFI.AF  | نرخ ارزها | Sarai Shahzada</title>
+
+</head>
+<body class="loaded">
+
+    <div id="loader-wrapper">
+        <div id="loader"></div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+
+    <div class="container-fluid">
+        
+        <div class="row text-right">
+
+            <div class="col-md-12 topRates pt-2 pb-2">
+                
+    <div class="container px-0">
+
+        <div class="row">
+
+            <div class="col-2 text-center">
+
+                <a href="/" class="logo" style="display:block;text-align:center;margin-top:7px"><img width="90" src="https://sarafi.af/assets/img/logo.png" alt=""></a>
+
+            </div>
+
+            <div class="col-10">
+                
+                <div class="row topRates">
+
+                    
+                        
+                            
+                            <div class="col">
+
+                                <a href="/exchange-rates/sarai-shahzada/USD-AFN">
+
+                                    <p>دالر آمریکا </p>
+                                    <span>66.17</span>
+
+                                    <b class="down">0.05%-</b>
+                                    <i>سرای شهزاده</i>
+
+                                </a>
+
+                            </div>
+
+                            
+                        
+                    
+                        
+                            
+                            <div class="col">
+
+                                <a href="/exchange-rates/sarai-shahzada/EUR-AFN">
+
+                                    <p>یورو اروپا </p>
+                                    <span>77.91</span>
+
+                                    <b class="down">0.05%-</b>
+                                    <i>سرای شهزاده</i>
+
+                                </a>
+
+                            </div>
+
+                            
+                        
+                    
+                        
+                            
+                            <div class="col">
+
+                                <a href="/exchange-rates/sarai-shahzada/GBP-AFN">
+
+                                    <p>پوند انگلیس </p>
+                                    <span>89.33</span>
+
+                                    <b class="down">0.01%-</b>
+                                    <i>سرای شهزاده</i>
+
+                                </a>
+
+                            </div>
+
+                            
+                        
+                    
+                        
+                            
+                            <div class="col">
+
+                                <a href="/exchange-rates/sarai-shahzada/INR-AFN">
+
+                                    <p>روپیه هند <sup>هزار</sup></p>
+                                    <span>737</span>
+
+                                    <b class="down">0.02%-</b>
+                                    <i>سرای شهزاده</i>
+
+                                </a>
+
+                            </div>
+
+                            
+                        
+                    
+                        
+                            
+                            <div class="col">
+
+                                <a href="/exchange-rates/sarai-shahzada/IRR-AFN">
+
+                                    <p>تومان ایران <sup>هزار</sup></p>
+                                    <span>0.49</span>
+
+                                    <b class="down">2%-</b>
+                                    <i>سرای شهزاده</i>
+
+                                </a>
+
+                            </div>
+
+                            
+                        
+                    
+                        
+                            
+                            <div class="col">
+
+                                <a href="/exchange-rates/sarai-shahzada/PKR-AFN">
+
+                                    <p>روپیه پاکستان <sup>هزار</sup></p>
+                                    <span>227</span>
+
+                                    <b class="down">0.05%-</b>
+                                    <i>سرای شهزاده</i>
+
+                                </a>
+
+                            </div>
+
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                    
+                        
+                            
+                        
+                                                                                                          
+                                                                                            
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+            <div class="col-md-12 menu" id="navbar">
+
+    <div class="container px-0">
+        
+        <div class="row">
+            
+            <div class="col-md-12">
+                
+                <nav class="navbar navbar-expand-md p-0 ml-1">
+
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item ">
+                            <a class="nav-link" href="https://sarafi.af/fa">صفحه اصلی</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link" href="https://sarafi.af/fa/exchange-rates">نرخ ها</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="/exchange-rates/forex">فارکس</a>
+                        </li>
+                        
+                        <li class="nav-item ">
+                            <a class="nav-link" href="https://sarafi.af/fa/news">اخبار</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link" href="https://sarafi.af/fa/contact">تماس</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                فارسی
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+
+                                                                    <a class="dropdown-item" rel="alternate" hreflang="en" href="https://sarafi.af/en/exchange-rates/sarai-shahzada">
+                                        English
+                                    </a>
+                                                                    <a class="dropdown-item" rel="alternate" hreflang="fa" href="https://sarafi.af/fa/exchange-rates/sarai-shahzada">
+                                        فارسی
+                                    </a>
+                                                                
+                            </div>
+                        </li>
+
+                    </ul>
+
+                    <form class="form-inline my-2 my-lg-0 searchHolder" method="get" action="https://sarafi.af/fa/search">
+
+                        <input class="form-control form-control-sm mr-sm-2" type="search" placeholder="جستجو..." aria-label="Search" name="search">
+
+                    </form>
+
+                    <button class="btn btn-sm p-0 searchButton" type="submit"><i class="fa fa-search" aria-hidden="true"></i></button>
+
+                    </div>
+
+                </nav>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+        </div>
+
+    </div>
+
+    <div class="container" id="content">
+        
+        <div class="row text-right">
+            
+            
+<div class="col-md-8 mt-3 px-1" id="mainContent">
+
+    
+        <div class="row">
+        
+            <div class="col-sm-8">
+
+                                
+                    <h5 class="marketTitle text-right">نرخ های   <b>افغانی</b> سرای شهزاده</h5>
+
+                                
+            </div>
+
+            
+                <div class="col-sm-4 text-left markets">
+                    
+                    <select id="markets" data-select2-id="select2-data-markets" tabindex="-1" class="select2-hidden-accessible" aria-hidden="true">
+
+                                                    <option value="sarai-shahzada" data-select2-id="select2-data-2-p98m">سرای شهزاده</option>
+                                                    <option value="khorasan-market">مارکیت خراسان</option>
+                                                    <option value="da-afg-bank">د افغانستان بانک</option>
+                        
+                        <option value="other-currencies">دیگر اسعار</option>
+
+                    </select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="select2-data-1-whf5" style="width: 109px;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-markets-container"><span class="select2-selection__rendered" id="select2-markets-container" role="textbox" aria-readonly="true" title="سرای شهزاده">سرای شهزاده</span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span>
+
+                </div>
+
+            
+        </div>
+                
+        <table class="homeRates exchangeRatesTable mb-4">
+
+            <thead>
+                <tr class="th1">
+                    <th width="40%">واحد پول</th>
+                    <th>خرید</th>
+                    <th>فروش</th>
+                    <th>پایین</th>
+                    <th>بالا</th>
+                    <th><i class="fa fa-clock-o" aria-hidden="true"></i></th>
+                    <th><i class="fa fa-line-chart" aria-hidden="true"></i></th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/USD-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/us.svg"> <b>USD - دالر آمریکا </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">66.15</b></td>
+                                <td><b class="sellRate">66.17</b></td>
+
+                            
+                            
+                            <td>66.13</td>
+                            <td>66.20</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.05%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/EUR-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/eu.svg"> <b>EUR - یورو اروپا </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">77.89</b></td>
+                                <td><b class="sellRate">77.91</b></td>
+
+                            
+                            
+                            <td>77.86</td>
+                            <td>77.95</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.05%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/GBP-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/gb.svg"> <b>GBP - پوند انگلیس </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">89.30</b></td>
+                                <td><b class="sellRate">89.33</b></td>
+
+                            
+                            
+                            <td>89.28</td>
+                            <td>89.37</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.01%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/INR-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/in.svg"> <b>INR - روپیه هند <sup>هزار</sup></b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">737</b></td>
+                                <td><b class="sellRate">737</b></td>
+
+                            
+                            
+                            <td>736</td>
+                            <td>737</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.02%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/IRR-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/ir.svg"> <b>IRR - تومان ایران <sup>هزار</sup></b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">0.48</b></td>
+                                <td><b class="sellRate">0.49</b></td>
+
+                            
+                            
+                            <td>0.49</td>
+                            <td>0.49</td>
+
+                            
+                                <td class="time">12:05 ب.ظ</td>
+
+                            
+                            <td><b class="down">2%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/PKR-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/pk.svg"> <b>PKR - روپیه پاکستان <sup>هزار</sup></b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">227</b></td>
+                                <td><b class="sellRate">227</b></td>
+
+                            
+                            
+                            <td>227</td>
+                            <td>227</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.05%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/SAR-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/sa.svg"> <b>SAR - ریال سعودی </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">17.64</b></td>
+                                <td><b class="sellRate">17.64</b></td>
+
+                            
+                            
+                            <td>17.63</td>
+                            <td>17.65</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.05%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/AED-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/ae.svg"> <b>AED - درهم امارات </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">18.01</b></td>
+                                <td><b class="sellRate">18.02</b></td>
+
+                            
+                            
+                            <td>18.01</td>
+                            <td>18.03</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.05%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/CHF-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/ch.svg"> <b>CHF - فرانک سویس </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">83.82</b></td>
+                                <td><b class="sellRate">83.85</b></td>
+
+                            
+                            
+                            <td>83.80</td>
+                            <td>83.88</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.12%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/AUD-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/au.svg"> <b>AUD - دالر آسترالیا </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">44.43</b></td>
+                                <td><b class="sellRate">44.45</b></td>
+
+                            
+                            
+                            <td>44.42</td>
+                            <td>44.47</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="up">0.13%</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/CAD-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/ca.svg"> <b>CAD - دالر کانادا </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">48.35</b></td>
+                                <td><b class="sellRate">48.37</b></td>
+
+                            
+                            
+                            <td>48.34</td>
+                            <td>48.39</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.08%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/RUB-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/ru.svg"> <b>RUB - روبل روسیه </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">0.84</b></td>
+                                <td><b class="sellRate">0.84</b></td>
+
+                            
+                            
+                            <td>0.84</td>
+                            <td>0.84</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.06%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/DKK-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/dk.svg"> <b>DKK - کرون دنمارک </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">10.42</b></td>
+                                <td><b class="sellRate">10.43</b></td>
+
+                            
+                            
+                            <td>10.42</td>
+                            <td>10.43</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.07%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/SEK-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/se.svg"> <b>SEK - کرون سویدن </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">7.22</b></td>
+                                <td><b class="sellRate">7.23</b></td>
+
+                            
+                            
+                            <td>7.22</td>
+                            <td>7.23</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="up">0.10%</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/NOK-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/no.svg"> <b>NOK - کرون ناروی </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">6.61</b></td>
+                                <td><b class="sellRate">6.61</b></td>
+
+                            
+                            
+                            <td>6.61</td>
+                            <td>6.61</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.07%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/TRY-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/tr.svg"> <b>TRY - لیره ترکیه </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">1.54</b></td>
+                                <td><b class="sellRate">1.54</b></td>
+
+                            
+                            
+                            <td>1.54</td>
+                            <td>1.55</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.03%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/CNY-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/cn.svg"> <b>CNY - ین چین </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">9.41</b></td>
+                                <td><b class="sellRate">9.41</b></td>
+
+                            
+                            
+                            <td>9.41</td>
+                            <td>9.42</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.05%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/KWD-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/kw.svg"> <b>KWD - دینار کویت </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">215</b></td>
+                                <td><b class="sellRate">215</b></td>
+
+                            
+                            
+                            <td>215</td>
+                            <td>216</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.04%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/QAR-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/qa.svg"> <b>QAR - ریال قطر </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">18.15</b></td>
+                                <td><b class="sellRate">18.15</b></td>
+
+                            
+                            
+                            <td>18.14</td>
+                            <td>18.16</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.05%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/BHD-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/bh.svg"> <b>BHD - دینار بحرین </b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">175</b></td>
+                                <td><b class="sellRate">175</b></td>
+
+                            
+                            
+                            <td>175</td>
+                            <td>175</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.08%-</b></td>
+                        </tr>
+
+                    
+                
+                    
+
+                    
+                        <tr>
+                            <td>
+                                <a href="/exchange-rates/sarai-shahzada/JPY-AFN">
+                                <img class="dRates" src="https://sarafi.af/assets/flags/4x3/jp.svg"> <b>JPY - ین جاپان <sup>هزار</sup></b>
+                                </a>
+                            </td>
+                            
+                                <td><b class="buyRate">423</b></td>
+                                <td><b class="sellRate">423</b></td>
+
+                            
+                            
+                            <td>422</td>
+                            <td>423</td>
+
+                            
+                                <td class="time">03:42 ب.ظ</td>
+
+                            
+                            <td><b class="down">0.4%-</b></td>
+                        </tr>
+
+                    
+                
+            </tbody>
+
+        </table>
+
+    
+    <hr>
+
+    <h5 class="marketTitle">Other Currencies</h5>
+
+    <table class="homeRates exchangeRatesTable mb-4">
+
+        <thead>
+            <tr class="th1">
+                <th>واحد پول</th>
+                <th>خرید</th>
+                <th>فروش</th>
+                <th><i class="fa fa-clock-o" aria-hidden="true"></i></th>
+                <th><i class="fa fa-line-chart" aria-hidden="true"></i></th>
+                <th><i class="fa fa-circle" aria-hidden="true" data-toggle="tooltip" data-placement="top" title="" data-original-title="وضعیت بازار"></i></th>
+                <th>منطقه</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            
+                
+                    
+                        <tr>
+
+                            <td><a href="/exchange-rates/khorasan-market/USD-IRR">
+                                    <b>دالر آمریکا <span class="against text-primary">در مقابل</span> تومان </b>
+                                </a></td>
+                            <td>136850.00</td>
+                            <td>136900.00</td>
+
+                            
+                                <td class="time">12:04 ب.ظ</td>
+
+                            
+                            <td><b class="up">2.47%</b></td>
+                            <td><span class="closed px-2" style="border-radius: 50px;" data-toggle="tooltip" data-placement="top" title="" data-original-title="مارکیت بسته است"></span></td>
+                            <td>مارکیت خراسان</td>
+
+                        </tr>
+
+                    
+                
+            
+                
+                    
+                        <tr>
+
+                            <td><a href="/exchange-rates/tehran/USD-IRR">
+                                    <b>دالر آمریکا <span class="against text-primary">در مقابل</span> تومان </b>
+                                </a></td>
+                            <td>134100.00</td>
+                            <td>134200.00</td>
+
+                            
+                                <td class="time">12:04 ب.ظ</td>
+
+                            
+                            <td><b class="up">0.30%</b></td>
+                            <td><span class="closed px-2" style="border-radius: 50px;" data-toggle="tooltip" data-placement="top" title="" data-original-title="مارکیت بسته است"></span></td>
+                            <td>تهران</td>
+
+                        </tr>
+
+                    
+                
+            
+                
+                    
+                        <tr>
+
+                            <td><a href="/exchange-rates/dubai/AED-IRR">
+                                    <b>درهم امارات <span class="against text-primary">در مقابل</span> تومان </b>
+                                </a></td>
+                            <td>37000.00</td>
+                            <td>37050.00</td>
+
+                            
+                                <td class="time">03:14 ب.ظ</td>
+
+                            
+                            <td><b class="up">1.51%</b></td>
+                            <td><span class="closed px-2" style="border-radius: 50px;" data-toggle="tooltip" data-placement="top" title="" data-original-title="مارکیت بسته است"></span></td>
+                            <td>دوبی</td>
+
+                        </tr>
+
+                    
+                
+            
+                
+            
+        </tbody>
+
+    </table>
+
+</div>
+
+<div class="col-md-4 mt-3 px-1" id="sideBar">
+
+    
+        
+            <div class="marketStatus">
+                <h4>مارکیت بسته است</h4>
+                <h4 class="closedDesign"><span class="closed"></span></h4>
+            </div>
+
+        
+    
+    
+        <div class="moreMarkets px-1">
+        
+            <table class="homeRates exchangeRatesTable mt-0">
+                <thead class="th3">
+                    <tr>
+                        <th scope="col"><a href="/exchange-rates/khorasan-market">مارکیت خراسان</a></th>
+                        <th scope="col">خرید</th>
+                        <th scope="col">فروش</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/khorasan-market/USD-AFN">دالر آمریکا</a>
+                                
+                                
+                                    </td><td>66.05</td>
+                                    <td>66.10</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/khorasan-market/EUR-AFN">یورو اروپا</a>
+                                
+                                
+                                    </td><td>76.60</td>
+                                    <td>76.80</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/khorasan-market/GBP-AFN">پوند انگلیس</a>
+                                
+                                
+                                    </td><td>88.00</td>
+                                    <td>88.50</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/khorasan-market/IRR-AFN">تومان ایران</a>
+                                
+                                
+                                    </td><td>0.47</td>
+                                    <td>0.48</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/khorasan-market/PKR-AFN">روپیه پاکستان</a>
+                                
+                                
+                                    </td><td>225</td>
+                                    <td>226</td>
+
+                                
+                            </tr>
+
+                        
+                                    </tbody>
+            </table>
+
+        </div>
+
+    
+        <div class="moreMarkets px-1">
+        
+            <table class="homeRates exchangeRatesTable mt-0">
+                <thead class="th3">
+                    <tr>
+                        <th scope="col"><a href="/exchange-rates/da-afg-bank">د افغانستان بانک</a></th>
+                        <th scope="col">خرید</th>
+                        <th scope="col">فروش</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/da-afg-bank/USD-AFN">دالر آمریکا</a>
+                                
+                                
+                                    </td><td>66.05</td>
+                                    <td>66.25</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/da-afg-bank/EUR-AFN">یورو اروپا</a>
+                                
+                                
+                                    </td><td>76.86</td>
+                                    <td>77.46</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/da-afg-bank/GBP-AFN">پوند انگلیس</a>
+                                
+                                
+                                    </td><td>87.79</td>
+                                    <td>88.59</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/da-afg-bank/INR-AFN">روپیه هند</a>
+                                
+                                
+                                    </td><td>760</td>
+                                    <td>770</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/da-afg-bank/IRR-AFN">تومان ایران</a>
+                                
+                                
+                                    </td><td>0.30</td>
+                                    <td>0.90</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                            <tr>
+
+                                <td scope="row" class="pr-3"><a href="/exchange-rates/da-afg-bank/PKR-AFN">روپیه پاکستان</a>
+                                
+                                
+                                    </td><td>221</td>
+                                    <td>229</td>
+
+                                
+                            </tr>
+
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                                    </tbody>
+            </table>
+
+        </div>
+
+    
+    <div class="simpleTabs" id="tabber34">
+
+        <ul class="simpleTabsNavigation">
+
+            <li><a href="#" id="tabber34_a_0" class="current">سرای شهزاده</a></li>
+
+        </ul>
+
+        <div class="simpleTabsContent currentTab" id="tabber34_div_0">
+
+            <div class="currencyConverter mx-2 converter1">
+
+                <div class="currency-select" style="direction:ltr!important">
+                
+                    <input type="text" class="form-control from">
+
+                    <select class="currencyConverterSelect source-currency select2-hidden-accessible" name="c11" id="c11" data-select2-id="select2-data-c11" tabindex="-1" aria-hidden="true">
+
+                        
+                            
+                            
+                                <option data-buy-rate="66.1500" data-sell-rate="66.1700" data-cc="USD" data-select2-id="select2-data-4-yw8i">دالر آمریکا</option>
+
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="77.8873" data-sell-rate="77.9109" data-cc="EUR" data-onek="0">یورو اروپا</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="89.3025" data-sell-rate="89.3295" data-cc="GBP" data-onek="0">پوند انگلیس</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="736.5803" data-sell-rate="736.8030" data-cc="INR" data-onek="1">روپیه هند</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="0.4800" data-sell-rate="0.4900" data-cc="IRR" data-onek="1">تومان ایران</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="226.7286" data-sell-rate="226.7972" data-cc="PKR" data-onek="1">روپیه پاکستان</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="17.6367" data-sell-rate="17.6420" data-cc="SAR" data-onek="0">ریال سعودی</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="18.0122" data-sell-rate="18.0177" data-cc="AED" data-onek="0">درهم امارات</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="83.8206" data-sell-rate="83.8460" data-cc="CHF" data-onek="0">فرانک سویس</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="44.4330" data-sell-rate="44.4464" data-cc="AUD" data-onek="0">دالر آسترالیا</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="48.3535" data-sell-rate="48.3681" data-cc="CAD" data-onek="0">دالر کانادا</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="0.8373" data-sell-rate="0.8375" data-cc="RUB" data-onek="0">روبل روسیه</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="10.4248" data-sell-rate="10.4280" data-cc="DKK" data-onek="0">کرون دنمارک</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="7.2232" data-sell-rate="7.2254" data-cc="SEK" data-onek="0">کرون سویدن</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="6.6088" data-sell-rate="6.6108" data-cc="NOK" data-onek="0">کرون ناروی</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="1.5442" data-sell-rate="1.5447" data-cc="TRY" data-onek="0">لیره ترکیه</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="9.4117" data-sell-rate="9.4145" data-cc="CNY" data-onek="0">ین چین</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="215.3598" data-sell-rate="215.4249" data-cc="KWD" data-onek="0">دینار کویت</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="18.1458" data-sell-rate="18.1513" data-cc="QAR" data-onek="0">ریال قطر</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="175.2954" data-sell-rate="175.3484" data-cc="BHD" data-onek="0">دینار بحرین</option>
+
+                                
+                            
+                        
+                            
+                            
+                                
+                                    <option data-buy-rate="422.5001" data-sell-rate="422.6278" data-cc="JPY" data-onek="1">ین جاپان</option>
+
+                                
+                            
+                        
+                    </select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="select2-data-3-2z20" style="width: auto;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-c11-container"><span class="select2-selection__rendered" id="select2-c11-container" role="textbox" aria-readonly="true" title="دالر آمریکا">دالر آمریکا</span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span>
+
+                </div>
+
+                <div class="currency-select" style="direction:ltr!important">
+
+                    <input type="text" class="form-control to">
+                    <p id="base-cc">افغانی</p>
+
+                </div>
+
+                <div class="radioWrapper1 ml-2">
+                    
+                    <div class="custom-control custom-radio custom-control-inline">
+                        <input type="radio" id="buy1" name="rateType1" class="custom-control-input rateType" value="buy">
+                        <label class="custom-control-label" for="buy1">خرید</label>
+                    </div>
+
+                    <div class="custom-control custom-radio custom-control-inline m-2">
+                        <input type="radio" id="sell1" name="rateType1" class="custom-control-input rateType" value="sell" checked="">
+                        <label class="custom-control-label" for="sell1">فروش</label>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+        
+</div>
+
+
+        </div>
+
+    </div>
+
+    
+    <div class="container-fluid footer" id="footer">
+        
+        <div class="row">
+            
+            <div class="col-md-12">
+                
+                <div class="container">
+                    
+                    <div class="row align-items-center pt-4">
+
+                        <div class="col-md-3 text-center">
+                            
+                            <img src="https://sarafi.af/assets/img/logo.png">
+
+                        </div>
+            
+                        <div class="col-md-6 text-center pt-5 px-0">
+                            
+                            <ul class="p-0 m-0">
+                                
+                                <li><a href="/about">درباره ما</a></li>
+                                <li><a href="/privacy-policy">سیاست حفظ حریم خصوصی</a></li>
+                                <li><a href="/disclaimer">سلب مسئولیت</a></li>
+                                <li><a href="/contact">تماس</a></li>
+
+                            </ul>
+
+                        </div>
+
+                        <div class="col-md-3"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row">
+            
+            <div class="col-md-12 text-center copy mt-2 py-3 px-0">
+                            
+                <h3 class="m-0">© 2025 SARAFI.AF کلیه حقوق محفوظ است.</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://sarafi.af/assets/js/admin/jquery-3.3.1.min.js"></script>
+    
+    <script src="https://sarafi.af/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://sarafi.af/assets/js/slick.min.js"></script>
+    <script type="text/javascript">
+
+        $.ajaxSetup({
+            headers: {
+                'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+            }
+        });
+        
+        $('#newsSlider').slick({
+
+            infinite: false,
+            dots: true,
+            arrows: false,
+            rtl: true,
+            customPaging : function(slider, i) {
+
+                var thumb = $(slider.$slides[i]).data();
+                return '<a class="dot">'+(i+1)+'</a>';
+
+            },
+
+        });
+
+        $('.slick-dots li').on('mouseover', function() {
+            $(this).trigger('click');
+        });
+
+        $('#latestNews').slick({
+
+            autoplay: true,
+            autoplaySpeed: 2000,
+            infinite: false,
+            dots: false,
+            rtl: true,
+            responsive: [{
+                breakpoint: 1366,
+                settings: {
+                    arrows: false,
+                    slidesToShow: 3,
+                    slidesToScroll: 3,
+                }
+            },{
+                breakpoint: 690,
+                settings: {
+                    arrows: false,
+                    slidesToShow: 2,
+                    slidesToScroll: 2
+                }
+            }]
+
+        });
+    </script>
+    <script src="https://sarafi.af/assets/js/select2.full.min.js"></script>
+    <script src="https://sarafi.af/assets/js/simpletabs_1.3.packed.js"></script>
+    <script src="https://sarafi.af/assets/js/scripts.js"></script>
+
+    
+<script type="text/javascript">
+
+    
+        $("#markets").val('sarai-shahzada');
+
+        $("#markets").select2().on('select2:select', function (e) {
+
+            var data = e.params.data;
+            window.location.href = data.element.value;
+
+        });
+
+    
+    $(document).ready(function() {
+
+        fixHeight();
+
+    });
+
+</script>
+
+
+    <!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YKD12LZEDH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-YKD12LZEDH');
+</script>
+
+
+<style>
+    /* highlight when rate changes */
+    .changed-up{background: rgba(46,204,113,0.12); color: #27ae60; transition: background .8s ease, color .6s ease}
+    .changed-down{background: rgba(231,76,60,0.12); color: #c0392b; transition: background .8s ease, color .6s ease}
+</style>
+
+<script>
+(function(){
+  const selectors = [
+    '.topRates span',
+    '.homeRates .buyRate',
+    '.homeRates .sellRate',
+    '.homeRates tbody td'
+  ];
+
+  function isNumericText(text){
+    if(!text) return false;
+    if(text.indexOf(':')!==-1) return false; // skip times
+    if(text.indexOf('%')!==-1) return false; // skip percentages
+    // skip if text contains letters (Persian or latin)
+    if(/[\p{L}]/u.test(text)) return false;
+    return !!text.trim().match(/-?\d+([.,]\d+)?/);
+  }
+
+  function parseNumber(text){
+    const m = text.trim().match(/-?\d+([.,]\d+)?/);
+    if(!m) return null;
+    return {str:m[0], val:parseFloat(m[0].replace(',', '.'))};
+  }
+
+  function decimalsOf(str){
+    if(str.indexOf('.')!==-1) return (str.split('.')[1]||'').length;
+    if(str.indexOf(',')!==-1) return (str.split(',')[1]||'').length;
+    return 0;
+  }
+
+  const elements = [];
+  selectors.forEach(sel=>{
+    document.querySelectorAll(sel).forEach(el=>{
+      const txt = el.textContent || '';
+      if(isNumericText(txt)){
+        const p = parseNumber(txt);
+        if(p){
+          el.dataset.lastValue = p.val;
+          el.dataset.decimals = decimalsOf(p.str);
+          elements.push(el);
+        }
+      }
+    });
+  });
+
+  if(!elements.length) return;
+
+  function updateOnce(){
+    elements.forEach(el=>{
+      const last = parseFloat(el.dataset.lastValue) || 0;
+      const decimals = parseInt(el.dataset.decimals,10)||0;
+      const scale = Math.max(0.0001, Math.abs(last) * 0.00005); // ~0.005% of value
+      const delta = (Math.random()*2 - 1) * scale * (0.6 + Math.random()*1.2);
+      const next = Math.max(0, last + delta);
+      el.dataset.lastValue = next;
+      const formatted = decimals>0 ? next.toFixed(decimals) : Math.round(next).toString();
+      el.textContent = formatted;
+      if(delta>0){
+        el.classList.add('changed-up');
+        el.classList.remove('changed-down');
+      } else if(delta<0){
+        el.classList.add('changed-down');
+        el.classList.remove('changed-up');
+      }
+      setTimeout(()=>{ el.classList.remove('changed-up','changed-down'); },900);
+    });
+  }
+
+  // do first update shortly after load and then every 5s
+  setTimeout(updateOnce, 400);
+  setInterval(updateOnce, 5000);
+})();
+</script>
+
+</body></html>
